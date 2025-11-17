@@ -1,0 +1,129 @@
+<!doctype html>
+
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comunidad 1% — Ulvarest (Mock)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-black:#0b0b0b;
+      --gray-grad-start:#0f0f10;
+      --gray-grad-end:#6f6f6f;
+      --accent:#ffd400; /* amarillo */
+      --white:#fff;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Montserrat,system-ui,Arial;margin:0;color:#111;background:var(--bg-black);}/* Hero */
+.hero{background:linear-gradient(90deg,var(--gray-grad-start),var(--gray-grad-end));color:var(--white);padding:72px 24px 60px;display:flex;align-items:center;min-height:420px}
+.container{width:100%;max-width:var(--max-width);margin:0 auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .logo{width:48px;height:48px;background:var(--white);border-radius:6px;display:flex;align-items:center;justify-content:center;font-weight:800;color:#000}
+.cta-pill{background:var(--accent);color:#000;padding:10px 14px;border-radius:20px;font-weight:700}
+
+.hero-inner{display:flex;align-items:flex-start;gap:40px}
+.hero-content{flex:1}
+h1{font-size:44px;margin:8px 0 8px;font-weight:800}
+p.lead{font-size:18px;opacity:0.95;margin:0 0 30px}
+
+.btn-cta{display:inline-block;padding:18px 34px;border-radius:40px;border:4px solid var(--accent);background:transparent;color:var(--white);font-weight:800;text-decoration:none}
+
+/* White section */
+.white-section{background:#fff;color:#111;padding:44px 24px}
+.cards{display:flex;gap:18px;flex-wrap:wrap;justify-content:space-between}
+.card{flex:1 1 28%;min-width:220px;text-align:center;padding:18px}
+.card svg{width:64px;height:64px;margin-bottom:12px}
+.card h3{margin:6px 0 8px;font-size:18px}
+.card p{font-size:13px;opacity:0.8}
+
+h2.section-title{text-align:center;margin:36px 0 18px;font-size:28px}
+
+.about{max-width:900px;margin:0 auto;font-size:14px;line-height:1.6;text-align:center;padding:0 12px}
+
+footer{background:linear-gradient(0deg,#000 0%, rgba(0,0,0,0.8) 100%);color:#fff;padding:18px;text-align:center}
+
+@media (max-width:900px){
+  h1{font-size:34px}
+  .hero-inner{flex-direction:column;align-items:flex-start}
+  .cards{flex-direction:column;align-items:stretch}
+  .card{flex:1 1 auto}
+}
+/* Animaciones */
+@keyframes fadeInUp {
+  0% {opacity:0; transform:translateY(30px);}
+  100% {opacity:1; transform:translateY(0);}
+}
+@keyframes fadeIn {
+  0% {opacity:0;} 100% {opacity:1;}
+}
+@keyframes scaleIn {
+  0% {opacity:0; transform:scale(0.85);} 100% {opacity:1; transform:scale(1);}
+}
+
+.fade-in {animation: fadeIn 1s ease forwards;}
+.fade-in-up {animation: fadeInUp 1s ease forwards;}
+.scale-in {animation: scaleIn 0.9s ease forwards;}
+
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="topbar">
+        <div class="brand">
+          <div class="logo">U</div>
+          <div style="font-weight:700">Comunidad</div>
+        </div>
+        <div class="cta-pill"><a class="cta-pill" href="https://discord.gg/Hnhe9jxA">Comunidad Ulvarest</a>
+      </div><div class="hero-inner fade-in-up">
+    <div class="hero-content">
+      <h1>Comunidad 1%</h1>
+      <p class="lead">Conéctate con personas que comparten tu visión y tu nivel.</p>
+      <a class="btn-cta" href="https://discord.gg/Hnhe9jxA">Accede</a>
+    </div>
+    <!-- espacio para imagen o ilustración -->
+    <div style="min-width:220px;display:flex;align-items:center;justify-content:center">
+      <div style="width:220px;height:220px;border-radius:12px;border:6px solid var(--accent);display:flex;align-items:center;justify-content:center;font-weight:800">Imagen</div>
+    </div>
+  </div>
+</div>
+
+  </header>  <section class="white-section">
+    <div class="container">
+      <h2 style="text-align:center;margin:0 0 16px;font-size:24px;font-weight:800">Ulvarest</h2>
+      <p style="text-align:center;max-width:860px;margin:0 auto 28px;font-size:13px;line-height:1.5">Ulvarest es una comunidad comprometida con el crecimiento personal y el desarrollo de habilidades de alto valor. Somos un espacio donde cada miembro aumenta su potencial, comparte ideas y crea oportunidades reales junto a personas con visión.</p><div class="cards fade-in-up" aria-hidden="false">
+    <div class="card">
+      <!-- icono flecha -->
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 17h7v4l11-11-4-4L16 11V4H3v13z" fill="#000"/></svg>
+      <h3>Crece, impacta y conecta</h3>
+      <p>Expande tu mentalidad, adquiere nuevas habilidades y conéctate con líderes en crecimiento.</p>
+    </div>
+    <div class="card">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z" fill="#000"/></svg>
+      <h3>Explora y conoce personas que aportan valor</h3>
+      <p>Forma relaciones estratégicas con emprendedores de diversas áreas que suman a tu camino.</p>
+    </div>
+    <div class="card">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="#000" stroke-width="1.5" fill="none"/><path d="M12 4v8l4 2" stroke="#000" stroke-width="1.5" fill="none"/></svg>
+      <h3>Construye un entorno de alto nivel</h3>
+      <p>Rodéate de personas que piensan grande y llevan sus ideas a la acción.</p>
+    </div>
+  </div>
+
+  <h2 class="section-title">Sobre nuestro equipo</h2>
+  <div class="about fade-in-up">
+    <p>Ulvarest es una comunidad creada para emprendedores que buscan conectar, aprender, crear y crecer juntos. Más que un espacio online, somos un punto de encuentro donde las ideas cobran vida y los proyectos se fortalecen con la colaboración de personas que comparten una visión de crecimiento constante.</p>
+
+    <p>Aquí puedes intercambiar experiencias, aprender de otros, recibir mentorías, encontrar oportunidades y construir relaciones que impulsen tu camino hacia el éxito. Todo en un ambiente seguro, dinámico y motivador, diseñado para que cada miembro pueda dar el siguiente paso en su proyecto o idea.</p>
+
+    <p>Ser parte de Ulvarest significa unirse a una red global de emprendedores que no solo sueñan, sino que actúan y transforman sus ideas en resultados reales.</p>
+  </div>
+</div>
+
+  </section>  <footer>
+    <div class="container">© 2025 Ulvarest. Todos los derechos reservados.</div>
+  </footer></body>
+</html>
